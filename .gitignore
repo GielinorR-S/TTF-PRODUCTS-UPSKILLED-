@@ -1,0 +1,13 @@
+/.vs/
+/bin/
+/obj/
+/packages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vsix
+*.nupkg
+.vscode/
+*.log
+[Tt]TFproducts.csv
