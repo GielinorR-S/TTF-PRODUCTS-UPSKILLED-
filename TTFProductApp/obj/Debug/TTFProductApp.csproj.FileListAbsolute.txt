@@ -1,0 +1,9 @@
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\bin\Debug\TTFproducts.csv
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\bin\Debug\TTFProductApp.exe.config
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\bin\Debug\TTFProductApp.exe
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\bin\Debug\TTFProductApp.pdb
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\obj\Debug\TTFProductApp.csproj.AssemblyReference.cache
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\obj\Debug\TTFProductApp.csproj.CoreCompileInputs.cache
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\obj\Debug\TTFProductApp.exe
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\obj\Debug\TTFProductApp.pdb
+C:\Users\Cini9\source\repos\TTFProductApp\TTFProductApp\obj\Debug\TTFProductApp.exe.config
